@@ -8,6 +8,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.util.ArrayList;
 import java.util.List;
 
 public abstract class BaseFormPage {
@@ -32,7 +33,7 @@ public abstract class BaseFormPage {
 
     protected void selectRadio(String question, String option) {
         WebElement card = getQuestionCard(question);
-        WebElement radio = card.findElement(By.xpath(String.format(".//div[@role='radio' and @data-value='%s']", option)));
+        WebElement radio = findOption(card, "radio", "data-value", option);
         clickAndVerifyChecked(radio);
     }
 
@@ -57,7 +58,7 @@ public abstract class BaseFormPage {
                 WebElement otherInput = card.findElement(By.xpath(".//input[@type='text']"));
                 otherInput.sendKeys(otherText);
             } else {
-                WebElement check = card.findElement(By.xpath(String.format(".//div[@role='checkbox' and @data-answer-value='%s']", op)));
+                WebElement check = findOption(card, "checkbox", "data-answer-value", op);
                 clickAndVerifyChecked(check);
             }
         }
@@ -90,7 +91,51 @@ public abstract class BaseFormPage {
         btn.click();
     }
 
-    // Hace clic y espera a que Google Forms confirme aria-checked="true"; si lo ignora, reintenta
+    private WebElement findOption(WebElement card, String role, String attr, String expectedText) {
+        List<WebElement> elementos = card.findElements(By.xpath(".//div[@role='" + role + "']"));
+        String target = normalizar(expectedText);
+
+        // 1. Coincidencia exacta normalizada (ignora espacios extra, nbsp y espacios alrededor de "/")
+        for (WebElement el : elementos) {
+            String val = el.getDomAttribute(attr);
+            if (normalizar(val).equals(target)) {
+                return el;
+            }
+        }
+
+        // 2. Coincidencia parcial por si el formulario tiene texto adicional o distinto final
+        if (target.length() >= 8) {
+            for (WebElement el : elementos) {
+                String val = el.getDomAttribute(attr);
+                if (val == null || "__other_option__".equals(val)) {
+                    continue;
+                }
+                String optNorm = normalizar(val);
+                if (optNorm.contains(target) || target.contains(optNorm)) {
+                    return el;
+                }
+            }
+        }
+
+        // Si no coincide, imprime las opciones reales del formulario para corregir rápido
+        List<String> opcionesReales = new ArrayList<>();
+        for (WebElement el : elementos) {
+            opcionesReales.add("[" + el.getDomAttribute(attr) + "]");
+        }
+        throw new RuntimeException("No se encontró [" + expectedText + "]. Opciones reales: " + opcionesReales);
+    }
+
+    private String normalizar(String texto) {
+        if (texto == null) {
+            return "";
+        }
+        return texto.replace('\u00A0', ' ')
+                .toLowerCase()
+                .replaceAll("\\s*/\\s*", "/")
+                .replaceAll("\\s+", " ")
+                .trim();
+    }
+
     private void clickAndVerifyChecked(WebElement element) {
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block: 'center'});", element);
         wait.until(ExpectedConditions.elementToBeClickable(element));
@@ -109,7 +154,7 @@ public abstract class BaseFormPage {
                         .until(ExpectedConditions.attributeToBe(element, "aria-checked", "true"));
                 return;
             } catch (Exception ignored) {
-                // Reintenta si Google Forms no registró el clic en la transición
+                // Reintenta si Google Forms ignoró el clic
             }
         }
     }
