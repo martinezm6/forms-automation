@@ -1,0 +1,2348 @@
+[
+  {
+    "id": 1,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "empleado",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Other:"
+    ],
+    "p5_other": "no hay bolsas en los botes",
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "todo se ve muy bien, ojala si lo pongan",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 2,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "supervisor",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que el bote se abra solo sin tocarlo",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 3,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "trabajo en tienda",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 1,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 4,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 5,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "repartidor",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Flojera o prisa en el momento",
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que los botes tengan pedal para abrirse y no tocarlos",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 6,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudio y trabajo",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que se puedan ganar premios cada semana",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 7,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo en cafe",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Other:"
+    ],
+    "p5_other": "la gente tira todo revuelto y ya da igual",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que el sensor del bote no falle cuando hay mucha luz",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 8,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "becario",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que haya mas botes en las oficinas",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 9,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "guardia",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": null,
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Other:",
+    "p11_other": "mapa para ver donde hay botes cerca",
+    "p12_mejoras": "poner ejemplos de envolturas comunes en el bote",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 10,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "secundaria",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que den buenos descuentos en cafe",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 11,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudio y trabajo",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que si funcionen los sensores y no se descompongan",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 12,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "trabajo en oficina",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento",
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "letras grandes y colores muy claros",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 13,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "estudiante y ayudo en un negocio",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que sea sencillo y sin tanto rodeo",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 14,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo en una tienda",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 15,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "analista",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "usar iconos grandes y colores faciles de identificar",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 16,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "estudio",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que los premios se puedan cambiar facil en tiendas",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 17,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "secundaria",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Beneficios institucionales (ej. Créditos)",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que tenga luz para verse bien en la noche",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 18,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo en cafe",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento",
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que haya varios en toda la escuela",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 19,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "diseñador",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que los premios no pidan tantos puntos",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 20,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "vendedor",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "explicar si los vasos de cafe van en carton o plastico",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 21,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "mesero",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "No tener claro en qué contenedor va cada residuo",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que se integre facil a la rutina de la oficina",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 22,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "estudio",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que sea como un juego",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 23,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "ama de casa",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "poder poner mi numero en una pantallita en vez de sacar el cel",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 24,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "cajero",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que se puedan compartir logros",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 25,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "cocinero",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Other:"
+    ],
+    "p5_other": "no hay bolsas en los botes",
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que los puntos se reflejen al instante",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 26,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "secundaria",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Promociones o cupones en comercios locales",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 27,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "asistente",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que no sea complicado usar el celular",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 28,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "soporte tecnico",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que acepten botellas aplastadas y sin aplastar",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 29,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "ayudante general",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Beneficios institucionales (ej. Créditos)",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "hacer campañas para que los alumnos lo usen bien",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 30,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que sea rapido",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 31,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "chofer",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que el escaneo sea super rapido para no perder tiempo",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 32,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "profesora",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 1,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 33,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "comerciante",
+    "p3_lugar_tiempo": "Transporte",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que tenga pedal para abrirse",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 34,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudio y trabajo",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "poner dibujos claros en cada tapa",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 35,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "oficinista",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Flojera o prisa en el momento",
+      "Other:"
+    ],
+    "p5_other": "en mi colonia no pasan por separado",
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que aseguren que si se recicla lo que se junta",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 36,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "chofer",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 1,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que los puntos no caduquen rapido",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 37,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "vendedor",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que no tarde en abrir la app",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 38,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "vendedora",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal",
+      "Other:"
+    ],
+    "p5_other": "no hay bolsas en los botes",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que den puntos extra los fines de semana",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 39,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "secundaria",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 5,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que se puedan lavar facil",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 40,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "mesero",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que reconozca el bote con solo acercar el cel",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 41,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "vendedor",
+    "p3_lugar_tiempo": "Transporte",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento",
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 42,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "becario",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": null,
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que los premios si esten chidos",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 43,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "guardia",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que tenga nfc para solo acercar el telefono",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 44,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "ama de casa",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que se pueda iniciar sesion con google rapido",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 45,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "nada en especial",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 46,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante de universidad",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "poner dibujos claros en el bote de que cosas si van ahi",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 47,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "mesero",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Other:"
+    ],
+    "p5_other": "casi nunca hay botes cerca",
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que te diga cuanto plastico has ayudado a reciclar",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 48,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "enfermero",
+    "p3_lugar_tiempo": "Transporte",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que se vea en tiempo real cuando sumas puntos",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 49,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "repartidor",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento",
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Other:"
+    ],
+    "p5_other": "no hay bolsas en los botes",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Beneficios institucionales (ej. Créditos)",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que la app no pida tantos datos personales",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 50,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "becario",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 5,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 51,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "cajero",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "No tener claro en qué contenedor va cada residuo",
+      "Other:"
+    ],
+    "p5_other": "casi nunca hay botes cerca",
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "ponerlos en plazas comerciales",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 52,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo medio tiempo",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 53,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "mesera",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que no pida registro largo",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 54,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "prepa",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Other:"
+    ],
+    "p5_other": "el camion de la basura luego junta todo",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 55,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "soporte tecnico",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que sea muy facil de entender para gente mayor",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 56,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudio y trabajo",
+    "p3_lugar_tiempo": "Espacios públicos",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que den cupones de comida cerca de la escuela",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 57,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo medio tiempo",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 58,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "entrenador",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Other:"
+    ],
+    "p5_other": "la gente tira todo revuelto y ya da igual",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 1,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que den puntos dobles en eventos de la escuela",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 59,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "estudiante",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que mande recordatorios suaves",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 60,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo en una tienda",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 61,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante de universidad",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Other:",
+    "p11_other": "avisos cuando haya promociones nuevas",
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 62,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante de universidad",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que los vacien seguido para que no huelan mal",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 63,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "soporte tecnico",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que den puntos por cada botella o lata",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 64,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudio y trabajo",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que este bonita y facil la interfaz",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 65,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "empleado",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que se pueda usar con codigo qr rapido",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 66,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "supervisor",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que no se trabe al leer el codigo",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 67,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante de universidad",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que haya varios en la calle y parques",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 68,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "ayudante general",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que este bien señalado cada compartimento",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 69,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "cajero",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que no necesite internet para registrar los puntos",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 70,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "profesora",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 1,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "ponerlos en las cafeterias de la facultad",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 71,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo en cafe",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "ponerlos en parques y gimnasios",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 72,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "ayudante general",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 1,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 73,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "diseñador",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que el bote avise cuando ya esta lleno",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 74,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "contador",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal",
+      "Other:"
+    ],
+    "p5_other": "a veces solo hay un bote para todo",
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que den cupones de comida rapida",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 75,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "universitario",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": null,
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que tenga un sensor para no tocar nada",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 76,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "ayudante general",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 2,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "dar mejores recompensas por reciclar",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 77,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "supervisor",
+    "p3_lugar_tiempo": "Transporte",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 78,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "estudiante de universidad",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "poder escanear el codigo de barras para saber donde tirarlo",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 79,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "universitario",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Que los botes estén llenos, sucios o con mal olor",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que se puedan cambiar puntos por horas de servicio o creditos",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 80,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "trabajo en ventas",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que tenga modo oscuro la app",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 81,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "trabajo en ventas",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 82,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "programador",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": null,
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que te avise si metiste algo en el lado equivocado",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 83,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "voy en la prepa",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "poner convenios con cafeterias cercanas",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 84,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "maestro",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Falta de botes claros o bien señalizados",
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Other:",
+    "p11_other": "avisos cuando haya promociones nuevas",
+    "p12_mejoras": "que los pongan en estaciones del metro",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 85,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "recepcionista",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 1,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que esten limpios los botes",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 86,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "becario",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que explique bien que va en organico e inorganico",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 87,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "estudiante y ayudo en un negocio",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 5,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Other:"
+    ],
+    "p5_other": "casi nunca hay botes cerca",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "poner uno en cada piso del edificio",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 88,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "trabajo medio tiempo",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que no ocupe mucho espacio",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 89,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "universitario",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Beneficios institucionales (ej. Créditos)"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que no se llene tan rapido la parte de plastico",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 90,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "ayudante general",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 3,
+    "p9_razon_no_uso": "Siento que los premios no valdrían el esfuerzo",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "poner competencias entre grupos de la escuela",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 91,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "cocinero",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No confío en que el sistema registre bien o que el bote funcione",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "poner ranking entre amigos o salones",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 92,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "contador",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales",
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que sean resistentes",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 93,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "programador",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "No ver un beneficio inmediato o personal",
+      "Falta de botes claros o bien señalizados"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que den dinero real o saldo para el cel",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 94,
+    "p1_edad": "18 - 24",
+    "p2_ocupacion": "ayudante general",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 3,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Other:",
+    "p11_other": "ver cuantos puntos me faltan para un premio",
+    "p12_mejoras": "que el bote tenga tapa automatica",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 95,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "repartidor",
+    "p3_lugar_tiempo": "Casa",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "Que los botes estén llenos, sucios o con mal olor",
+      "No ver un beneficio inmediato o personal",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 3,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Dinero / cashback o sorteos"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "poner botes cerca del metro o paradas de camion",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 96,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "ama de casa",
+    "p3_lugar_tiempo": "Transporte",
+    "p4_frecuencia_separacion": 3,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Falta de botes claros o bien señalizados",
+      "Other:"
+    ],
+    "p5_other": "no hay bolsas en los botes",
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "Prefiero tirar la basura rápido y ya",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Ver tu historial y progreso de impacto",
+    "p11_other": null,
+    "p12_mejoras": "que sea sin contacto por higiene",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 97,
+    "p1_edad": "25 - 34",
+    "p2_ocupacion": "trabajo en ventas",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 5,
+    "p8_probabilidad_ambos": 5,
+    "p9_razon_no_uso": "Me daría flojera abrir/escanear en la app cada vez que tiro algo",
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Guía rápida para saber dónde va cada residuo",
+    "p11_other": null,
+    "p12_mejoras": "que sea muy rapido el proceso",
+    "p13_prueba_piloto": "Tal vez, según donde sea"
+  },
+  {
+    "id": 98,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "estudiante y ayudo en un negocio",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 4,
+    "p5_dificultades": [
+      "No tener claro en qué contenedor va cada residuo",
+      "Falta de botes claros o bien señalizados",
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 2,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Ninguna, no me motivan los puntos para esto"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "que tenga buscador en la app para saber donde va cada cosa",
+    "p13_prueba_piloto": "No por ahora"
+  },
+  {
+    "id": 99,
+    "p1_edad": "45 +",
+    "p2_ocupacion": "empleado de gobierno",
+    "p3_lugar_tiempo": "Trabajo",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "Flojera o prisa en el momento"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 5,
+    "p7_probabilidad_app": 2,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": "No quiero sacar mi teléfono en botes públicos o con las manos sucias",
+    "p10_recompensas": [
+      "Dinero / cashback o sorteos",
+      "Descuentos en comida, café o snacks"
+    ],
+    "p11_funcion_valiosa": "Catálogo claro y rápido de recompensas",
+    "p11_other": null,
+    "p12_mejoras": "",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  },
+  {
+    "id": 100,
+    "p1_edad": "- 18",
+    "p2_ocupacion": "secundaria",
+    "p3_lugar_tiempo": "Escuela",
+    "p4_frecuencia_separacion": 2,
+    "p5_dificultades": [
+      "No ver un beneficio inmediato o personal"
+    ],
+    "p5_other": null,
+    "p6_probabilidad_bote": 4,
+    "p7_probabilidad_app": 4,
+    "p8_probabilidad_ambos": 4,
+    "p9_razon_no_uso": null,
+    "p10_recompensas": [
+      "Descuentos en comida, café o snacks",
+      "Promociones o cupones en comercios locales"
+    ],
+    "p11_funcion_valiosa": "Retos o rachas semanales",
+    "p11_other": null,
+    "p12_mejoras": "que sea facil de limpiar por dentro",
+    "p13_prueba_piloto": "Si, me gustaría probarla"
+  }
+]
